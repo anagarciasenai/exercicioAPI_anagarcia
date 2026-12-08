@@ -3,27 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Previsão do Tempo</title>
+    <title>Pokédex</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+
     <div class="container">
-        <h1>Previsão do Tempo</h1>
-        <form id="climaForm">
+
+
+        <h1> Descubra o Pokemon </h1>
+
+
+        <form id="pokemonForm">
+
+
             <div>
-                <label for="cidadeInput">Cidade:</label>
-                <input type="text" id="cidadeInput" placeholder="EX: São Paulo">
+                <label for="pokemonInput">Digite o nome do Pokémon:</label>
+                <input type="text" id="pokemonInput" placeholder="Ex: pikachu">
             </div>
+
+
+            <div>
+                <label for="numero">Número:</label>
+                <input type="text" id="numero" readonly>
+            </div>
+
+
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" readonly>
+            </div>
+
+
+            <div>
+                <label for="tipo">Tipo:</label>
+                <input type="text" id="tipo" readonly>
+            </div>
+
+
+            <div>
+                <label for="altura">Altura:</label>
+                <input type="text" id="altura" readonly>
+            </div>
+
+
+            <div>
+                <label for="peso">Peso:</label>
+                <input type="text" id="peso" readonly>
+            </div>
+
+
+            <div>
+                <label for="habilidades">Habilidades:</label>
+                <input type="text" id="habilidades" readonly>
+            </div>
+
+
+            <div>
+                <label>Imagem do Pokémon:</label>
+                <img id="imagem" src="" alt="Imagem do Pokémon">
+            </div>
+
+
+            <div id="resultado"></div>
+
 
             <div id="botoes">
                 <button type="submit" id="btnpesquisar">Buscar</button>
                 <button type="button" id="btnlimpar">Limpar</button>
             </div>
+
+
         </form>
 
-        <div id="resultado"></div>
+
     </div>
 
+
     <script src="script.js"></script>
+
+
 </body>
 </html>
